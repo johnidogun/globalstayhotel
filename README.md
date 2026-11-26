@@ -1,0 +1,2 @@
+# globalstayhotel
+yes
